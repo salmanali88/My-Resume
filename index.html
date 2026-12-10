@@ -29,13 +29,16 @@
     --gr: max(16px, env(safe-area-inset-right, 0px));
     color-scheme: light;
   }
-  --blue-gradient: linear-gradient(
-  155deg,
-  #0755F5 0%,
-  #0638D8 34%,
-  #001A9B 68%,
-  #000B68 100%
-); 
+ .hero,
+ .contact {
+    background: linear-gradient(
+        155deg,
+        #0755F5 0%,
+        #0638D8 34%,
+        #001A9B 68%,
+        #000B68 100%
+    ) !important;
+  }
 
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-color: var(--blue) var(--paper); }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
